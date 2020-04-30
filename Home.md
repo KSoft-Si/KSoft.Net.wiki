@@ -1,1 +1,1 @@
-e
+[All Methods](https://github.com/KSoft-Si/KSoft.Net/wiki/All-Methods)
